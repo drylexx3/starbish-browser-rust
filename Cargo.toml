@@ -1,0 +1,31 @@
+[package]
+name = "starbish-browser"
+version = "1.8.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "Starbish Browser — navegador de privacidad en Rust (GTK4 + WebKitGTK), sesión amnésica, escudo y buscador propio"
+
+[[bin]]
+name = "starbish-browser"
+path = "src/main.rs"
+
+[dependencies]
+gtk4 = { version = "0.11", features = ["v4_14"] }
+webkit6 = "0.6"
+glib = "0.22"
+gio = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+percent-encoding = "2"
+base64 = "0.22"
+scraper = "0.29"
+ureq = { version = "3", features = ["native-tls", "gzip"] }
+gdk-pixbuf = "0.22"
+async-channel = "2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

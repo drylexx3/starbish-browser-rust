@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Starbish Browser
+Comment=Navegador de privacidad en Rust: sesión amnésica, escudo y buscador propio
+Exec=starbish-browser %U
+Icon=starbish-browser
+Terminal=false
+Categories=Network;WebBrowser;
+MimeType=text/html;x-scheme-handler/http;x-scheme-handler/https;
+StartupWMClass=com.starbish.Browser
